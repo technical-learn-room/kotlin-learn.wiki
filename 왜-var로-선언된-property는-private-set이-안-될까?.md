@@ -119,4 +119,17 @@ class Person(
 엔티티의 변경마다 `save()` 메소드를 호출해야 합니다.  
 이는 로직을 더럽히는데 주축을 담당하게 될 수도 있습니다.  
 
+### 3. Backing Field 사용하기  
+`Backing Field`를 사용하는 방법도 존재하지만 사용하지 않는 것을 추천합니다.  
+
 ## 그래서 코틀린에서는 왜 프로퍼티에 private set` 기능을 제공 안 하나요?  
+아래 참조한 문서들을 살펴보면 코틀린 공식 사이트에서 왜 안되게 해두었는가를 두고 싸우고 있는 것을 볼 수 있습니다.  
+`owner` 키워드를 제공하여 `private set`인 프로퍼티를 만들 수 있게 해야한다는 주장도 있고  
+다른 개발자들도 위 해결책-1을 이용하여 해결하는 것 같으며,  
+코틀린의 공식 입장도 없기 때문에 딱히 이유는 없는 것 같습니다.  
+추후에 업데이트를 통해 해결되었으면 좋겠습니다.  
+
+## 참조  
+> [Private setter for var in primary constructor](https://discuss.kotlinlang.org/t/private-setter-for-var-in-primary-constructor/3640)  
+> [How to use custom setter in Kotlin class constructor body](https://discuss.kotlinlang.org/t/how-to-use-custom-setter-in-kotlin-class-constructor-body/5487)  
+> [In kotlin, how to make the setter of properties in primary constructor private?](https://stackoverflow.com/questions/44404969/in-kotlin-how-to-make-the-setter-of-properties-in-primary-constructor-private)  
