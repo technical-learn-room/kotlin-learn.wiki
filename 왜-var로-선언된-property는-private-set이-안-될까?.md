@@ -54,7 +54,7 @@ class Person(
 그러면 실제로 개발할 때는 어떻게 우회하여 해결할까요?  
 
 ## 해결책  
-### 1. 실제 선언을 클래스의 `body`에 두어 필드로 관리하기  
+### 1. 실제 선언을 클래스의 body에 두어 필드로 관리하기  
 ```kotlin
 @Entity
 @Table(name = "person")
