@@ -1,1 +1,1 @@
-Welcome to the kotlin-learn wiki!
+코틀린을 공부하면서 궁금했던 점을 해소하는 공간입니다!!
