@@ -21,7 +21,7 @@ class Person(
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id")
-    var id: Long = 0
+    var id: Long? = null
 }
 ```
 근데 이렇게 엔티티로 생성한 `Person` 객체의 상태를 변경하려면 어떻게 해야 할까요?  
@@ -47,7 +47,7 @@ class Person(
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id")
-    var id: Long = 0
+    var id: Long? = null
 }
 ```
 제목에서 말했듯이 코틀린에서는 프로퍼티에 대해 `private set` 기능을 제공하지 않습니다.  
@@ -66,7 +66,7 @@ class Person(
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id")
-    var id: Long = 0
+    var id: Long? = null
 
     @Column(name = "name")
     var name = name
@@ -101,7 +101,7 @@ class Person(
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id")
-    var id: Long = 0
+    var id: Long? = null
 
     fun eatRiceCakeSoup(): Person {
         val person = Person(
